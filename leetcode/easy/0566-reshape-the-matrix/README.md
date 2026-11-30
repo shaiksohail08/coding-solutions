@@ -46,8 +46,8 @@ Output: [[1,2],[3,4]]
 
 **Language:** C  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 15.7 MB (beats 85.89%)  
-**Submitted:** 2026-11-30T10:21:16.594Z  
+**Memory:** 15.9 MB (beats 31.87%)  
+**Submitted:** 2026-11-30T10:21:36.726Z  
 
 ```c
 #include <stdlib.h>
